@@ -1,0 +1,28 @@
+{
+  "name": "freelancing-skills",
+  "title": "Freelancing Skills",
+  "headline": "freelancers who want better clients, clear scopes, fair prices and invoices that get paid",
+  "description": "Agent skills for freelance proposals, pricing, scope and clients",
+  "intro": "Freelancing Skills is a free, open-source collection of 19 agent skills for freelancers, covering proposals, rates, quotes, scope of work, contracts, client emails, invoices, disputes and repeat work. Each skill is a SKILL.md file that teaches an agent the order of work, the traps and the checks for one real freelance job, and makes it ask before it sends anything for you. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "audience": "For freelancers in any field, from developers and designers to writers, virtual assistants and bookkeepers, whether they are new and winning a first client or experienced and tired of scope creep and late payments. You get proposals written around the client's problem, a rate built from your real costs, quotes and scopes that hold up, contract questions worth raising, calm replies for hard moments, and a plan for turning one project into steady work. The agent drafts and checks; you decide and send.",
+  "notice": "These skills help with process and wording. They are not legal, tax or financial advice. Contract, tax and late payment rules differ by country, so confirm them with a qualified professional where you work.",
+  "accent": "#0f4c5c",
+  "category": "productivity",
+  "topics": ["agent-skills", "ai-agents", "claude-code", "codex", "skills", "freelancing", "freelancer", "freelance", "upwork", "fiverr", "proposal-writing", "pricing", "scope-of-work", "contracts", "invoicing", "client-management", "small-business", "remote-work"],
+  "tryFirst": [
+    { "problem": "I send proposals every day and almost nobody replies", "skill": "freelance-proposal-writer" },
+    { "problem": "I have no idea what hourly rate to charge", "skill": "freelance-rate-calculator" },
+    { "problem": "The client keeps adding small extras for free", "skill": "scope-change-request" },
+    { "problem": "My invoice is three weeks overdue and the client is silent", "skill": "invoice-payment-follow-up" },
+    { "problem": "A client sent me a contract and I do not understand half of it", "skill": "freelance-contract-review" },
+    { "problem": "Good projects end and the client never comes back", "skill": "retainer-proposal" }
+  ],
+  "faq": [
+    { "q": "How do I calculate my freelance hourly rate?", "a": "Add your monthly personal needs, business costs and savings, adjust for the tax you must set aside, and divide by the hours you can really bill in a year, which is always fewer than the hours you work. That gives a floor rate; your asking rate sits above it and is checked against what similar freelancers charge." },
+    { "q": "What should a freelance proposal include?", "a": "The client's problem in their words in the first line, your closest proof, a short plan specific to the job, one smart question, and a clear next step with a price or a priced first milestone. Keep it short and answer every screening question the client asked." },
+    { "q": "How do I stop scope creep as a freelancer?", "a": "Agree a written scope with checkable deliverables, an out-of-scope list and counted revision rounds before you start. When a new request arrives, compare it to the scope and offer the client a choice: add it for a price and a new date, swap it for something planned, or move it to a later phase." },
+    { "q": "What do I do when a client does not pay an invoice?", "a": "Check the invoice reached the person who pays, then follow up politely in writing on a planned schedule, ask for an expected payment date, and pause work if your agreement allows it. If that fails, options such as the platform's dispute process, mediation or small claims depend on where you are, so check local rules or ask a lawyer." },
+    { "q": "Do I need a contract for small freelance jobs?", "a": "A short written agreement helps even for small jobs, because it records the scope, price, payment terms and who owns the work. On a marketplace the platform's terms cover much of this, and for larger or unusual work a lawyer in your country should review the contract." },
+    { "q": "Is it legal to send cold emails to find freelance clients?", "a": "It depends on the country of the sender and the recipient: some places allow relevant messages to business addresses with a clear opt-out, and others require prior consent. Read your regulator's guidance, identify yourself honestly, write only to published business contacts and stop when someone asks." }
+  ]
+}

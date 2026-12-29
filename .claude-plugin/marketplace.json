@@ -1,0 +1,16 @@
+{
+  "name": "freelancing-skills",
+  "description": "Freelancers who want better clients, clear scopes, fair prices and invoices that get paid. 19 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "freelancing-skills",
+      "source": "./",
+      "description": "Freelancers who want better clients, clear scopes, fair prices and invoices that get paid. 19 skills.",
+      "category": "productivity"
+    }
+  ]
+}

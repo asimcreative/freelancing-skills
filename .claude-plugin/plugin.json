@@ -1,0 +1,22 @@
+{
+  "name": "freelancing-skills",
+  "version": "1.0.0",
+  "description": "Freelancers who want better clients, clear scopes, fair prices and invoices that get paid. 19 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/freelancing-skills/",
+  "repository": "https://github.com/asimcreative/freelancing-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "freelancing",
+    "freelancer",
+    "freelance"
+  ]
+}
