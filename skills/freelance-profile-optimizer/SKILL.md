@@ -1,10 +1,10 @@
 ---
 name: freelance-profile-optimizer
-description: Reviews and rewrites a freelancer's marketplace or website profile, including headline, overview, services, portfolio picks, skills tags and rates, so it speaks to one type of client, matches the words they search and proves the claims. Use when someone wants to improve their freelance profile, write a profile headline or bio, get more invites or views, choose a niche, or asks why their profile gets no responses.
+description: Reviews and rewrites a freelancer's marketplace or website profile, including headline, overview or bio, services, portfolio picks, skills tags and rate, so it speaks to one type of client, uses the words they search and backs every claim with proof. Use when someone wants to improve their Upwork or Fiverr profile, write a freelance profile headline or bio, get more profile views and invites, choose a niche, or asks why their freelance profile gets no responses.
 license: MIT
 ---
 
-# Freelance Profile Optimizer
+# Freelance Profile Headline and Bio Rewrite
 
 A profile has one job: make the right client think "this person understands my problem" within a few seconds, and then believe it. Most profiles fail by trying to appeal to everyone, opening with "I am a hardworking professional", and listing every skill the person has touched. This skill narrows the profile to a clear client and rewrites it around proof.
 
@@ -22,7 +22,7 @@ If the user cannot name one type of client, help them choose. A narrow niche ("b
 
 ## Headline
 
-The headline appears in search results next to the name. Make it say what the user does, for whom, and ideally the result.
+On most marketplaces the headline appears in search results next to the name. Make it say what the user does, for whom, and ideally the result.
 
 | Weak | Stronger |
 | --- | --- |
@@ -34,7 +34,7 @@ Use the words clients search for, in plain form. Avoid stacking unrelated titles
 
 ## Overview or bio
 
-The first two lines show before "more", so they carry the profile.
+On many platforms only the first lines show before a "more" link, so they carry the profile. Check how much the user's platform shows.
 
 ```text
 [Line 1-2: the client's problem and that the user solves it]

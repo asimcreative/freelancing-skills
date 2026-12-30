@@ -1,10 +1,10 @@
 ---
 name: project-handoff-offboarding
-description: Closes a freelance project cleanly with a final delivery checklist, handover notes the client can use without the freelancer, transfer of files and accounts, removal of access, a final invoice and a close-out message that invites a review and future work. Use when someone is finishing a project, delivering final files, handing over a website or account, asks how to end a project professionally, or needs a project handover document.
+description: Closes a freelance project cleanly with a final delivery checklist, handover notes the client can use without the freelancer, transfer of files, accounts and licenses, removal of access, a final invoice and a close-out message that invites a review and future work. Use when someone is finishing a project, delivering final files, handing over a website or account, asks how to end a freelance project professionally, or needs a project handover document or client offboarding checklist.
 license: MIT
 ---
 
-# Project Handoff and Offboarding
+# Project Handover and Client Offboarding Checklist
 
 How a project ends is what the client remembers when a friend asks for a recommendation. A messy ending, with files scattered, the freelancer still holding admin passwords, and no notes, turns a good project into a support burden. A clean ending leaves the client independent, the freelancer protected, and the door open for more work.
 

@@ -1,10 +1,10 @@
 ---
 name: retainer-proposal
-description: Turns a finished freelance project into repeat or ongoing work by spotting the next need, then designing and pitching a monthly retainer or support plan with clear hours or deliverables, rollover rules, response times and an exit clause. Use when someone wants repeat clients, steady monthly income, to offer maintenance or a support plan, to pitch a retainer to a happy client, or asks how retainer agreements work for freelancers.
+description: Turns a finished freelance project into repeat or ongoing work by spotting the next need, then designing and pitching a monthly retainer or support plan with clear hours or deliverables, rollover rules, response times and an exit clause. Use when someone wants repeat clients or steady monthly income, wants to offer a maintenance or support plan, to pitch a retainer to a happy client, asks how to price a retainer, or asks how retainer agreements work for freelancers.
 license: MIT
 ---
 
-# Retainer Proposal
+# Freelance Retainer Proposal and Monthly Support Plan
 
 Winning a new client usually takes more effort than getting more work from a happy one. Yet many freelancers finish a project, send the last invoice, and never contact the client again. This skill finds the next real need and packages it as a retainer: a regular monthly arrangement that gives the client reliable help and the freelancer steadier income.
 
@@ -81,7 +81,7 @@ If it helps, we can try it for [short period] and review together. Would you lik
 
 ## Running it well
 
-- Send the monthly report on the same day each month. It is the main reason clients renew.
+- Send the monthly report on the same day each month. It shows the client what they pay for, which matters most when renewal comes up.
 - Track hours or deliverables in a format the client can see.
 - Raise issues early: if the client sends far more requests than the plan covers, propose a bigger plan or a priority list rather than doing extra work quietly.
 - Review the retainer every few months: is the client getting value, and is the user being paid fairly?

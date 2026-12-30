@@ -1,10 +1,10 @@
 ---
 name: job-post-screening
-description: Screens a freelance job post or a new client before you spend time or bid credits on it, scoring fit, budget realism, client signals and scam warning signs, and ends with bid, ask first, or skip. Use when someone asks whether a job is worth applying to, whether a client looks legit or like a scam, why a post feels off, or which of several posts to bid on first.
+description: Screens a freelance job post or a new client before you spend time or bid credits on it, scoring fit, budget realism, client signals and scam warning signs, and ends with bid, ask first, or skip. Use when someone asks whether a job is worth applying to, whether a client is legit or a scam, how to spot freelance job scams or fake clients, why a post feels off, or which of several posts to bid on first.
 license: MIT
 ---
 
-# Job Post Screening
+# Freelance Job Post Screening and Scam Check
 
 Most wasted freelance time is spent on jobs that were never a good fit: budgets that cannot cover the work, clients who never hire, and scams dressed as jobs. A five-minute screen before writing a proposal saves hours. This skill gives a verdict with reasons the user can check.
 
@@ -39,6 +39,7 @@ Treat any one of these as a reason to stop and warn the user:
 - Asks for personal documents, bank logins, or to install remote-access software on the user's computer.
 - Asks for a "free test" that is the actual deliverable (a full article, a full logo, a working feature).
 - Asks the user to create accounts, verify phone numbers or receive codes on their behalf.
+- Asks the user to receive and reship packages, or to accept money into their own account and pass it on. This can make the user part of a fraud.
 - Offers pay far above the market for trivial work.
 - Uses a company name that does not match the email domain, or a brand-new domain.
 

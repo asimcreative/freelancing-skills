@@ -1,10 +1,10 @@
 ---
 name: testimonial-referral-request
-description: Asks happy clients for testimonials, marketplace reviews and referrals at the right moment, with guided questions that produce specific, believable quotes, honest rules on consent and incentives, and a simple way to track who was asked. Use when someone wants more reviews or testimonials, asks how to request a review from a client, needs a referral request email, or wants to collect social proof for their freelance profile or website.
+description: Asks happy clients for testimonials, marketplace reviews and referrals at the right moment, with guided questions that produce specific, believable quotes, honest rules on consent and incentives, and a simple way to track who was asked. Use when someone wants more client reviews or testimonials, asks how to ask a client for a testimonial or review, needs a referral request email, or wants social proof for their freelance profile or website.
 license: MIT
 ---
 
-# Testimonial and Referral Request
+# Asking Clients for Testimonials, Reviews and Referrals
 
 A specific testimonial from a real client is the strongest proof a freelancer can show a stranger. Referrals from happy clients are often the best leads a freelancer gets. Both come from asking at the right time, in the right way. Most freelancers either never ask or ask with a vague "could you leave me a review?" and get a vague answer, or none.
 

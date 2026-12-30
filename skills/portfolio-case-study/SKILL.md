@@ -1,10 +1,10 @@
 ---
 name: portfolio-case-study
-description: Turns a finished freelance project into a short portfolio case study with the client's problem, the approach, the work and a measured or honest result, ready for a website, a marketplace portfolio or a proposal link, and checks permission to show it. Use when someone wants to build a freelance portfolio, write a case study, show past work without screenshots alone, or has no portfolio and asks what to put in one.
+description: Turns a finished freelance project into a short portfolio case study with the client's problem, the approach, the work and a measured or honest result, ready for a website, a marketplace portfolio or a proposal link, and checks permission to show it. Use when someone wants to build a freelance portfolio, write a case study, show past work without screenshots alone, or asks how to make a portfolio with no clients or no experience.
 license: MIT
 ---
 
-# Portfolio Case Study
+# Freelance Portfolio Case Study Writer
 
 A gallery of screenshots shows that someone can make things. A case study shows that they can solve a client's problem, which is what clients pay for. Two or three good case studies in the user's niche beat twenty unrelated thumbnails. This skill writes a case study a busy client can scan in under a minute.
 

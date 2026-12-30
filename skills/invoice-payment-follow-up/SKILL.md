@@ -1,12 +1,12 @@
 ---
 name: invoice-payment-follow-up
-description: Prepares a complete freelance invoice and a polite, firm sequence of payment reminders for late or unpaid invoices, from a friendly nudge to pausing work and a final notice, with a log of every step. Use when someone needs to make an invoice, asks what an invoice must include, has a client who has not paid, needs a payment reminder email, or asks how to chase an overdue invoice.
+description: Prepares a complete freelance invoice and a polite, firm sequence of payment reminders for late or unpaid invoices, from a friendly nudge to pausing work and a final notice, with a log of every step and the options if the client still does not pay. Use when someone needs to make an invoice, asks what a freelance invoice must include, needs a payment reminder or overdue invoice email, or asks what to do when a client will not pay.
 license: MIT
 ---
 
-# Invoice and Payment Follow-up
+# Freelance Invoice and Late Payment Reminders
 
-Getting paid is part of the job, not a favor to ask for. Most late payments are not bad intent: the invoice went to the wrong person, lacked a purchase number, or sat in someone's inbox. A clear invoice and a steady, polite follow-up sequence solve most of them. This skill covers both, and knows when to stop and suggest outside help.
+Getting paid is part of the job, not a favor to ask for. Many late payments are not bad intent: the invoice went to the wrong person, lacked a purchase number, or sat in someone's inbox. A clear invoice and a steady, polite follow-up sequence solve most of them. This skill covers both, and knows when to stop and suggest outside help.
 
 Invoice content rules, tax lines and late payment rights depend on the country where the user is registered, and sometimes on the client's country. The agent asks where the user is based and tells them to check their tax authority's rules or an accountant before adding tax or legal lines.
 
@@ -97,7 +97,7 @@ Never threaten a step the user is not ready to take.
 
 ## When the sequence fails
 
-List options for the user to consider, without recommending a legal step: the platform's dispute process, a formal demand letter, mediation, a small claims process where available, or a collection service. Rules, costs and time limits differ by country. Suggest the user checks their local small claims or consumer court guidance, or speaks to a lawyer for larger amounts.
+List options for the user to consider, without recommending a legal step: the platform's dispute process, a formal demand letter, mediation, a small claims process where available, or a collection service. Rules, costs and time limits differ by country, and every route has a deadline (to open a platform dispute, to answer a chargeback, to file a claim), so find the relevant one early. Suggest the user checks their local small claims or consumer court guidance, or speaks to a lawyer for larger amounts.
 
 Late payment interest or fees may be allowed by law or by contract in some places. Tell the user to check what applies before adding any charge to an invoice.
 
