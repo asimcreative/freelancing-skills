@@ -1,10 +1,10 @@
 ---
 name: freelance-rate-calculator
-description: Works out a freelancer's floor hourly rate from real costs, tax set-aside and billable hours, then a target rate and day rate, and explains when to price by the hour, by the project or by value. Use when someone asks how much to charge, what their hourly rate should be, whether they are undercharging, how to convert a salary to a freelance rate, or how to price for clients in another country.
+description: Works out a freelancer's floor hourly rate from real living and business costs, tax set-aside and billable hours, then a target rate, day rate and minimum project size, and explains when to charge by the hour, by the project or by value. Use when someone asks how much to charge as a freelancer, what their freelance hourly rate should be, whether they are undercharging, how to convert a salary to a freelance rate, or how to price for clients in another country.
 license: MIT
 ---
 
-# Freelance Rate Calculator
+# Freelance Hourly Rate Calculator
 
 New freelancers usually pick a rate by looking at what others charge, then wonder why they are busy and still short of money. The rate has to start from the user's own numbers: what life and the business cost, how much tax to set aside, and how many hours can really be billed. Market rates come second, as a check.
 
@@ -25,7 +25,7 @@ Ask for monthly figures in the user's own currency:
 Billable hours are hours a client pays for. They are always fewer than working hours, because finding clients, admin, invoicing, learning and unpaid revisions take time.
 
 ```text
-Working weeks a year  = 52 - holidays - sick days - public holidays - slow weeks
+Working weeks a year  = 52 - holidays - sick days - public holidays - slow weeks (all counted in weeks)
 Weekly working hours  = what the user can sustain, not their best week
 Billable share        = the part of working time that is paid client work
 Billable hours a year = working weeks x weekly hours x billable share
@@ -55,6 +55,8 @@ Floor rate = 22,588 / 1,056 = about 21.4 an hour
 If a platform keeps 10%: 21.4 / 0.9 = about 23.8 an hour
 ```
 
+Check the sums before handing them over. A common slip is to add the fee as 21.4 x 1.1 = 23.5, which leaves the user short, because the platform takes its share of the higher figure. Some fees are fixed per payment or change with the amount billed, so use the method the platform's fee page describes.
+
 The floor is the lowest rate at which the business pays its way. It is not the asking rate.
 
 A single tax share is a simplification. Income tax is often charged in bands, some business costs may reduce taxable income, and social or pension contributions may be separate. Ask the accountant for an effective share that covers all of them, and redo the sum when it changes.
@@ -67,7 +69,7 @@ Add a margin above the floor for growth, quiet months and late payers. Then chec
 - Clients in different countries pay different rates. Pricing for the client's market instead of the user's home cost of living is fair, as long as the quality and communication match that market.
 - If the target is far above the market for the user's current proof, the fix is better proof and a narrower niche, not a lower floor.
 
-Convert the hourly target into a **day rate** (hourly times the hours in a working day, often rounded) and a **minimum project size** so small jobs do not cost more in admin than they pay.
+Convert the hourly target into a **day rate** (the target hourly rate times the hours the user gives a client in one day, often rounded) and a **minimum project size** so small jobs do not cost more in admin than they pay.
 
 ## Hourly, fixed price or value
 

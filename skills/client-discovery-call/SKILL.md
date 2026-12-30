@@ -1,12 +1,12 @@
 ---
 name: client-discovery-call
-description: Prepares a freelancer for a first call with a prospective client, with research to do beforehand, a timed agenda, questions about goals, budget, decision makers and deadlines, and a follow-up summary that leads to a proposal. Use when someone has a discovery call, intro call, interview or first meeting with a client, asks what questions to ask a new client, or needs to write up call notes into next steps.
+description: Prepares a freelancer for a discovery call with a prospective client, with quick research beforehand, a timed 30-minute agenda, the questions to ask about goals, budget, decision makers and deadlines, and a follow-up summary email that leads to a proposal. Use when someone has a discovery call, intro call, sales call or first meeting with a client, asks what questions to ask a new client or how to ask a client about their budget, or needs to turn call notes into a summary and next steps.
 license: MIT
 ---
 
-# Client Discovery Call
+# Client Discovery Call Questions and Agenda
 
-The first call decides more than the proposal does. A freelancer who asks good questions sounds like an expert, finds the real problem, learns the budget and the deadline, and can quote accurately. One who only answers questions ends up competing on price. This skill prepares the call, runs the agenda and writes the follow-up.
+The first call often decides more than the proposal does. A freelancer who asks good questions sounds like an expert, finds the real problem, learns the budget and the deadline, and can quote accurately. One who only answers questions ends up competing on price. This skill prepares the call, runs the agenda and writes the follow-up.
 
 ## Research before the call
 

@@ -1,12 +1,12 @@
 ---
 name: scope-of-work-document
-description: Turns a client conversation into a written scope of work with goals, deliverables, exclusions, acceptance criteria, revision limits, responsibilities and a timeline, so both sides agree what done means before work starts. Use when someone asks for a scope of work, SOW, project brief, statement of work, requirements document or project outline for a freelance job, or says a client keeps asking for more.
+description: Turns a client conversation into a written scope of work with goals, deliverables, exclusions, acceptance criteria, revision limits, responsibilities and a timeline, so both sides agree what done means before work starts. Use when someone asks for a scope of work template, SOW, statement of work, project brief, requirements document or project outline for a freelance job, asks what to include in a scope of work, or says a client keeps asking for more.
 license: MIT
 ---
 
-# Scope of Work Document
+# Scope of Work (SOW) for Freelance Projects
 
-Most freelance disputes are not about quality. They are about what was agreed. A scope of work written before the project starts turns "I thought that was included" into a question both sides can answer by reading one page. This skill writes that page in plain words the client will actually read.
+Many freelance disputes are not really about quality. They are about what was agreed. A scope of work written before the project starts turns "I thought that was included" into a question both sides can answer by reading one page. This skill writes that page in plain words the client will actually read.
 
 A scope of work describes the work. It works best next to a contract that covers payment, ownership and ending the project. If the user has no contract, say so and suggest the freelance-contract-review skill.
 

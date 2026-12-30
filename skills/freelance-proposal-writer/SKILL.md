@@ -1,10 +1,10 @@
 ---
 name: freelance-proposal-writer
-description: Writes a short, specific freelance proposal or cover letter for one job post, built around the client's problem, proof that you have solved it before, a clear first step and a price or a path to one. Use when someone asks to write a proposal, bid, cover letter or pitch for a job on a freelance marketplace, a reply to a request for quote, or a response to a client who posted a project and asked for applications.
+description: Writes a short, specific freelance proposal or cover letter for one job post, built around the client's problem, proof that you have solved it before, answers to every screening question, a clear first step and a price or a path to one. Use when someone asks to write an Upwork proposal, a bid, a cover letter or a pitch for a freelance job, a reply to a request for quote, or asks why their proposals get no replies and how to win more freelance jobs.
 license: MIT
 ---
 
-# Freelance Proposal Writer
+# Freelance Proposal and Cover Letter Writer
 
 A proposal is read in a few seconds, often on a phone, next to dozens of others. The client is not looking for the best writer. They are looking for the person who understood the job and lowers their risk. This skill writes one proposal for one post, and refuses to produce a generic template that could be sent to anyone.
 
@@ -42,7 +42,7 @@ Keep it between 120 and 250 words for most marketplace posts. Longer only when t
 [Sign-off with first name]
 ```
 
-The first two lines matter most, because marketplaces show only a preview before the client clicks. Do not spend them on "Hello, I hope you are well" or "I am a passionate developer with...".
+The first two lines matter most, because many marketplaces show only a preview before the client clicks. Do not spend them on "Hello, I hope you are well" or "I am a passionate developer with...".
 
 ## A worked example
 
@@ -53,9 +53,9 @@ Weak opening: "Dear Hiring Manager, I am an expert Shopify developer with 6 year
 Stronger draft:
 
 ```text
-A mobile score of 28 with many apps installed usually means app scripts are loading on every page, even where they are not used. I would check that first.
+A mobile score of 28 with many apps installed often means app scripts are loading on every page, even where they are not used. I would check that first.
 
-Last month I did this for a clothing store: removed two unused apps, delayed three scripts and compressed the hero images. Mobile load time went from about 9 seconds to 4. Before and after report: [link]
+I did this for a clothing store: removed two unused apps, delayed three scripts and compressed the hero images. Mobile load time went from [before] to [after] on the same test. Before and after report: [link]
 
 My plan for your store:
 1. Audit every installed app and the scripts it adds, and list which pages need each one.
@@ -69,7 +69,7 @@ I can do the audit as a first fixed-price step and quote the fixes once we both 
 Sara
 ```
 
-The numbers in this example are the user's own results. If the user has none, leave the result out rather than estimate one.
+The past project and its result in this draft are placeholders. Fill them only with a project and measured figures the user confirms. If the user has none, leave the result out rather than estimate one. Speed scores vary between runs, so before and after figures only count when they come from the same tool and settings.
 
 ## Answer screening questions properly
 
@@ -101,6 +101,6 @@ Before handing it over, check:
 - [ ] Every claim and link came from the user.
 - [ ] Any test instruction in the post was followed.
 - [ ] There is exactly one clear next step.
-- [ ] It reads well in a phone preview (first 200 characters).
+- [ ] It reads well in a phone preview (the first two lines; preview length differs by platform).
 
 Give the user the draft and the questions it raises. The user submits it. Do not submit or send a proposal, or spend paid bid credits, without the user's explicit OK.

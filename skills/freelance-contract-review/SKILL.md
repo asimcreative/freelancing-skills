@@ -1,10 +1,10 @@
 ---
 name: freelance-contract-review
-description: Reads a freelance or client contract clause by clause and flags what is missing, one-sided or unclear, covering payment, ownership of work, termination, liability, confidentiality, non-compete and disputes, with plain-language questions to raise. Use when someone asks to review a client contract, check an NDA or agreement before signing, draft a simple freelance contract, or asks what a clause means. Not legal advice.
+description: Reads a freelance or client contract clause by clause and flags what is missing, one-sided or unclear, covering payment terms, ownership of work, termination and kill fees, liability, confidentiality, non-compete and disputes, with plain-language questions to raise before signing. Use when someone asks to review a client contract, check an NDA or freelance agreement before signing, needs a simple freelance contract template, or asks what a clause means. Not legal advice.
 license: MIT
 ---
 
-# Freelance Contract Review
+# Freelance Contract Review Before You Sign
 
 Freelancers often sign whatever the client sends, or work with no contract at all. Either way, the problems show up late: an unpaid final invoice, a client who claims rights to the freelancer's old code, or a clause that makes the freelancer liable for the client's lost profits. This skill helps the user understand a contract and prepare questions. It does not replace a lawyer.
 
@@ -27,6 +27,7 @@ Read the whole document once without comment. Then go through these areas and qu
 
 - Are the legal names right on both sides?
 - Does it define the work, or point to a scope document? A contract that says "services as requested from time to time" lets the scope grow without limit.
+- Does it treat the user like staff: fixed hours, exclusive work, the client's equipment, no right to send a substitute? Terms like these can affect whether the user counts as self-employed, with tax and legal effects for both sides. The tests differ by country, so flag them for an accountant or lawyer.
 
 ### 2. Payment
 
@@ -46,7 +47,8 @@ Read the whole document once without comment. Then go through these areas and qu
 ### 4. Termination
 
 - Can either side end the contract, with how much notice?
-- If the client ends early, is the user paid for work done so far and for costs already committed?
+- If the client ends early, is the user paid for work done so far and for costs already committed? A kill fee (a set payment if the client cancels after work starts) protects time the user turned other work away for.
+- Does the contract renew itself? Note any automatic renewal and the date by which either side must give notice.
 - What must be handed over on termination?
 
 ### 5. Liability and indemnity
@@ -83,7 +85,7 @@ Sort findings by priority: high (money or rights at serious risk), medium (uncle
 
 ## Missing clauses
 
-If any of these are absent, list them: scope reference, payment terms, late payment, ownership and license, portfolio use, termination, liability cap, revisions, change requests, confidentiality, governing law.
+If any of these are absent, list them: scope reference, payment terms, late payment, expenses, ownership and license, portfolio use, termination and kill fee, liability cap, revisions, change requests, confidentiality, governing law.
 
 ## Drafting a simple contract
 

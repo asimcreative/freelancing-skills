@@ -1,10 +1,10 @@
 ---
 name: client-onboarding-kickoff
-description: Sets up a new freelance project after the client says yes, with a welcome message, a checklist of access and materials to collect, safe handling of logins, a kickoff meeting agenda and agreed communication rules. Use when someone just won a client or signed a contract and asks what to do next, needs a welcome email, client onboarding checklist, kickoff agenda or list of things to ask the client for before starting.
+description: Sets up a new freelance project after the client says yes, with a welcome email, a client onboarding checklist of access and materials to collect, safe handling of logins, a kickoff meeting agenda and agreed communication rules. Use when someone just won a client or signed a contract and asks what to do next, needs a new client welcome email, a client onboarding process, a kickoff meeting agenda or a list of things to ask the client for before starting.
 license: MIT
 ---
 
-# Client Onboarding and Kickoff
+# Client Onboarding Checklist and Kickoff Meeting
 
 The days right after a client says yes set the tone for the whole project. If the freelancer chases logins for two weeks, the deadline slips and the client blames the freelancer. A short, organized start shows the client they hired a professional and gets everything needed in one go.
 

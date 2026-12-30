@@ -1,10 +1,10 @@
 ---
 name: rate-increase-notice
-description: Plans and writes a rate increase for existing freelance clients, deciding who gets the new rate, when, and with how much notice, then drafting a short, confident notice and replies for clients who push back. Use when someone wants to raise their prices, increase their hourly rate, charge existing clients more, tell a client about a price change, or is afraid of losing clients after a rate increase.
+description: Plans and writes a rate increase for existing freelance clients, deciding who gets the new rate, when, and with how much notice, then drafting a short, confident rate increase letter and replies for clients who push back. Use when someone wants to raise their freelance rates, increase their hourly rate, charge existing clients more, needs a price increase email to clients, or is afraid of losing clients after a rate increase.
 license: MIT
 ---
 
-# Rate Increase Notice
+# Rate Increase Letter for Freelance Clients
 
 Freelancers often keep their first rate for years because asking existing clients for more feels risky. Meanwhile costs rise and skills grow, and the oldest clients become the worst-paid work. A rate increase handled with notice, a clear reason and no apology is a normal business step. This skill plans the increase and writes the messages.
 
@@ -26,12 +26,13 @@ Group the clients:
 | Group | Approach |
 | --- | --- |
 | New clients | Quote the new rate from today. No notice needed. |
+| Prospects who already have a quote | Honor the quote until its validity date. New rate after that. |
 | Ongoing clients with no fixed term | Notice before the new rate starts, then apply it. |
 | Clients under a fixed-price project | Finish the project at the agreed price. New rate for new work. |
 | Retainers or contracts with a set term | New rate from the next term, with the notice the contract requires. |
 | A key client the user cannot lose yet | Consider a smaller step now and a second step later, or a longer notice period. |
 
-Notice length is the user's choice unless the contract says otherwise. Give enough notice for the client to plan a budget. Many freelancers give a month or more for ongoing work, and longer for large clients with yearly budgets.
+Notice length is the user's choice unless the contract says otherwise. Give enough notice for the client to plan a budget. A month or more is a sensible starting point for ongoing work. Larger clients often fix budgets for a year ahead, so ask when their budget cycle starts and give notice before it.
 
 ## Writing the notice
 

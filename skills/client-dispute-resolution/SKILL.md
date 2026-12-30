@@ -1,12 +1,12 @@
 ---
 name: client-dispute-resolution
-description: Helps a freelancer handle an unhappy or difficult client calmly, by separating facts from feelings, checking the scope and messages, choosing between fixing, a partial refund, a compromise or ending the project, and writing replies that lower the heat. Use when a client is angry, threatens a bad review, refuses to pay, asks for a refund, opens a dispute on a platform, or when someone wants to end a project or fire a client.
+description: Helps a freelancer handle a difficult or unhappy client calmly, by separating facts from feelings, checking the scope and messages, choosing between a fix, a partial refund, a compromise or ending the project, and writing replies that lower the heat. Use when a client is angry, threatens a bad review, refuses to pay, asks for a refund, opens a platform dispute or a chargeback, or when someone asks how to deal with a difficult client, how to fire a client politely or how to end a freelance contract.
 license: MIT
 ---
 
-# Client Dispute Resolution
+# Handling a Difficult Client and Freelance Disputes
 
-When a client is unhappy, the freelancer's first instinct is to defend or to give in. Both are usually wrong. The better path is slower: find out what the client is really unhappy about, check it against what was agreed, and offer a fair way forward in writing. Most disputes end there. A few need the platform or outside help, and this skill says when.
+When a client is unhappy, the freelancer's first instinct is to defend or to give in. Both are usually wrong. The better path is slower: find out what the client is really unhappy about, check it against what was agreed, and offer a fair way forward in writing. Many disputes end there. A few need the platform or outside help, and this skill says when.
 
 Disputes over money or contracts can have legal consequences that depend on the country and the platform. For large amounts or threats of legal action, the user should get advice from a lawyer. This skill helps with communication and organizing facts; it is not legal advice.
 
@@ -79,7 +79,11 @@ If a client threatens a bad review unless they get free work or a refund, the us
 
 ## Platform disputes
 
-If the work was through a marketplace, the platform's dispute or mediation process decides most payment disputes. Help the user prepare: a timeline of events with dates, the scope, delivery evidence, and the key messages. Keep it factual and short. The platform's rules on what evidence counts and on time limits change, so the user should read the current help pages.
+If the work was through a marketplace, the platform's dispute or mediation process decides most payment disputes. Help the user prepare: a timeline of events with dates, the scope, delivery evidence, and the key messages. Keep it factual and short. Find the response deadline first: platforms close disputes that get no answer in time. The platform's rules on what evidence counts and on time limits change, so the user should read the current help pages.
+
+## Chargebacks
+
+If the client paid by card or through a payment service and files a chargeback, the card issuer and the payment provider run the process, not the freelancer. The provider sets a short window to respond, and a chargeback with no response can be lost by default. Help the user build the same evidence pack (agreement, delivery proof, approvals, messages) and submit it through the provider before the deadline. Tell the user not to refund outside the process while a chargeback is open, because the client could end up paid twice.
 
 ## Ending a client relationship
 

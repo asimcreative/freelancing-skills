@@ -1,10 +1,10 @@
 ---
 name: client-email-writer
-description: Writes clear, calm client emails and messages for the everyday moments of freelance work, including weekly status updates, asking for feedback or missing materials, reporting a delay, admitting a mistake, nudging a silent client and saying no politely. Use when someone asks how to reply to a client, needs a professional email to a client, wants to tell a client about a delay or problem, or must follow up with a client who stopped responding.
+description: Writes clear, calm client emails and messages for everyday freelance work, including weekly status updates, asking for feedback or missing materials, reporting a delay, apologizing for a mistake, following up with a client who stopped responding and saying no politely. Use when someone asks how to reply to a client, needs a professional email to a client, wants an email for a project delay, or must follow up with a client who is not responding or has gone silent.
 license: MIT
 ---
 
-# Client Email Writer
+# Professional Client Emails for Freelancers
 
 Clients judge a freelancer by their messages as much as by their work. A good client message is short, says the most important thing first, and makes the next step obvious. This skill drafts those messages for the moments that come up in every project, and keeps the tone calm even when the user is frustrated.
 

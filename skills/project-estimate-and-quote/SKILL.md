@@ -1,10 +1,10 @@
 ---
 name: project-estimate-and-quote
-description: Breaks a freelance project into tasks, estimates each with a low and high range, adds risk buffers and turns the result into a clear quotation with options, payment milestones and a validity date. Use when someone needs a quote, estimate, quotation, price breakdown or fixed-price bid for a client project, asks how long a project will take, or wants to offer good, better and best packages.
+description: Breaks a freelance project into tasks, estimates each with a low and high range, adds named risk buffers and turns the result into a clear quotation with options, payment milestones and a validity date. Use when someone needs a quote, estimate, quotation template, price breakdown or fixed-price bid for a client project, asks how to estimate a freelance project or how long it will take, or wants to offer good, better and best packages.
 license: MIT
 ---
 
-# Project Estimate and Quote
+# Freelance Project Estimate and Quote
 
 A quote is a promise. A wrong one costs the freelancer unpaid weeks or costs the client trust. Good estimates come from breaking the work down until each piece is small enough to judge, being honest about what is unknown, and writing the assumptions into the quote so the price only holds for the work described.
 
@@ -46,11 +46,11 @@ Build pages                       14      22       content supplied by client
 Contact form + email setup         2       5       depends on hosting access
 Testing (3 browsers, 2 phones)     3       5
 Handover video + guide             2       3
-Project communication              4       6       ~10% of the work
+Project communication              4       6       about a tenth of the rest
 Total                             37      60
 ```
 
-Hypothetical figures. To price it, take a point between low and high based on how well the user knows this kind of job: closer to high for a new type of project or an unknown client, closer to the middle for repeat work they have done many times.
+Hypothetical figures. To price it, take a point between low and high based on how well the user knows this kind of job: closer to high for a new type of project or an unknown client, closer to the middle for repeat work they have done many times. For example, at a hypothetical target rate of 40 an hour, 37 to 60 hours is 1,480 to 2,400. For a job type the user has done a few times, pricing at 52 hours gives 2,080 before any risk line.
 
 ## Add buffers for real risk
 

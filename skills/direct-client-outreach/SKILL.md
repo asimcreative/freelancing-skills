@@ -1,10 +1,10 @@
 ---
 name: direct-client-outreach
-description: Plans lawful, respectful direct outreach to find freelance clients outside marketplaces, choosing a narrow target list, researching each business, writing short personal first messages and at most a couple of follow-ups, and honoring opt-outs and anti-spam rules. Use when someone wants to find clients without Upwork or Fiverr, write a cold email or LinkedIn message to a potential client, follow up on a pitch, or build a list of prospects.
+description: Plans lawful, respectful outreach to find freelance clients outside marketplaces, choosing a narrow target list, researching each business, writing short personal cold emails and at most a couple of follow-ups, and honoring opt-outs and anti-spam rules. Use when someone asks how to find freelance clients without Upwork or Fiverr, wants to write a cold email or LinkedIn message to a potential client, needs a follow-up after a pitch with no reply, or wants to build a prospect list.
 license: MIT
 ---
 
-# Direct Client Outreach
+# Cold Email Outreach to Find Freelance Clients
 
 Marketplaces are crowded and take fees. Contacting businesses directly can find better clients, but only when it is personal, relevant and rare. Mass messages with a template and a link are ignored, reported as spam, and in many places break the law. This skill builds a small, careful outreach plan that a business owner would not mind receiving.
 
@@ -15,7 +15,7 @@ Rules on unsolicited business email and messages differ by country. Some places 
 Before planning, ask the user which countries they and their prospects are in, and tell them to read the official guidance from the relevant regulator. This skill follows a cautious baseline everywhere:
 
 - Write only to business contact details that the business published for this kind of contact.
-- Identify the user honestly: real name, business, how to reach them.
+- Identify the user honestly: real name, business, how to reach them. Some laws also require a postal or business address in commercial email, so check what applies.
 - Make it easy to say no, and never contact someone again after they ask you to stop.
 - No purchased lists, no scraped personal emails, no automation tools that break a site's terms.
 

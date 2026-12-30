@@ -1,10 +1,10 @@
 ---
 name: scope-change-request
-description: Handles scope creep on a freelance project by checking each new client request against the agreed scope, then writing a friendly change request with the extra price, time and effect on deadlines, or a swap for something already planned. Use when a client keeps adding work, asks for "just one small change", wants extra pages or features, or when someone asks how to say a request is out of scope without upsetting the client.
+description: Handles scope creep on a freelance project by checking each new client request against the agreed scope, then writing a friendly change request with the extra price, time and effect on deadlines, or a swap for something already planned. Use when a client keeps adding work, asks for "just one small change", wants extra pages or features, or when someone asks how to handle scope creep, needs a change request template, or wants to say a request is out of scope without upsetting the client.
 license: MIT
 ---
 
-# Scope Change Request
+# Handling Scope Creep with a Change Request
 
 Scope creep is rarely one big demand. It is twenty small ones, each too small to argue about, that together add weeks of unpaid work. The cure is not refusing requests. It is treating every request the same way: compare it to the scope, then offer the client a clear choice with a price and a date.
 
@@ -40,7 +40,7 @@ Estimate the hours with a low and high range, as for any task. Then work out the
 
 ## Step 4: Offer choices, not a wall
 
-Clients accept change requests far more easily when they can pick an option.
+Clients usually find a change request easier to accept when they can pick an option.
 
 1. **Add it:** extra price and new date.
 2. **Swap it:** drop something of similar size from the scope that the client cares less about, at no extra cost.
@@ -75,7 +75,7 @@ If the contract or platform requires a formal amendment or a new milestone, the 
 ## Patterns worth pointing out
 
 - **Many small asks from different people on the client side.** Suggest that all requests go through one contact.
-- **Requests that start with "while you are at it".** These are almost always changes.
+- **Requests that start with "while you are at it".** These are usually changes.
 - **The scope was vague from the start.** The fix for next time is a better scope of work. For this project, agree a written list of what remains.
 - **The user keeps saying yes for free.** Show them the total hours of unbilled changes so far, so the cost is visible.
 
