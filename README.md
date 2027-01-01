@@ -6,6 +6,8 @@
 
 **[Browse and search the skills on the website](https://asimcreative.github.io/freelancing-skills/)**
 
+If these skills save you time, a ⭐ star on GitHub helps other people find them.
+
 > **Note:** These skills help with process and wording. They are not legal, tax or financial advice. Contract, tax and late payment rules differ by country, so confirm them with a qualified professional where you work.
 
 ## Install
